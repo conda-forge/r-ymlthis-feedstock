@@ -3,7 +3,7 @@
 
 package:
   name: r-ymlthis
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 31c082333b6f88da2c5dee8fb87d8215e9f0e0414318d43fd71e82bc33198698
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
